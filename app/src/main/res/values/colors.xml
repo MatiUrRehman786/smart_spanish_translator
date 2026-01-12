@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#242424</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_alpha">#E6FFFFFF</color>
+    <color name="base">#F2F2F6</color>
+    <color name="app_color">#58C0CD</color>
+    <color name="grey100">#787879</color>
+    <color name="grey50">#C6C6C8</color>
+    <color name="grey75">#EBEBEB</color>
+    <color name="grey25">#E9E9EE</color>
+    <color name="grey0">#FBFBFF</color>
+    <color name="red">#E64844</color>
+    <color name="dull">#80242424</color>
+
+</resources>

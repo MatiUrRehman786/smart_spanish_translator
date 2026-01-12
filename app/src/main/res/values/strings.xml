@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SmartSpanishTranslator</string>
+    <string name="spanish_to_english_translator">SPANISH TO\nENGLISH\nTRANSLATOR</string>
+    <string name="splash_description">Translate any language instantly!\ncommunicate effortlessly with real-\ntime text and voice translation.</string>
+    <string name="this_section_may_contain_ads">This section may contain ads</string>
+    <string name="translate">Translate</string>
+    <string name="camera">Camera</string>
+    <string name="conversation">Chat</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="english_us">English (US)</string>
+    <string name="enter_text">Enter Text</string>
+    <string name="spanish">Spanish</string>
+    <string name="view">View</string>
+    <string name="languages">Languages</string>
+    <string name="clear_conversation">Clear Conversation</string>
+    <string name="play_translations">Play Translations</string>
+    <string name="auto_translate">Auto Translate</string>
+    <string name="detect_language">Detect Language</string>
+    <string name="face_to_face">Face to Face</string>
+    <string name="side_by_side">Side by Side</string>
+    <string name="select_language">Select Language</string>
+    <string name="search_language">Search language...</string>
+    <string name="share_with_friends">Share with friends</string>
+    <string name="rate_the_app">Rate the app</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="exit">Exit</string>
+    <string name="image_translation">Image Translation</string>
+    <string name="text_will_be_here">Text will be here...</string>
+    <string name="submit">Submit</string>
+    <string name="close_the_app">Close the app?</string>
+    <string name="do_you_want_to_exit_the_translator_now">Do you want to exit the\ntranslator now?</string>
+    <string name="rate_us_des">Your feedback motivate us to keep improving and deliver an even better experience for you!</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="actual_text">Actual Text</string>
+    <string name="delete_conversation">Delete Conversation?</string>
+</resources>

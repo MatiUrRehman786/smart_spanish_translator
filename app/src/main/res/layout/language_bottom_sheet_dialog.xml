@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/titleTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_language"
+        android:textColor="@color/black"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/poppins_bold"
+        android:textSize="@dimen/_18ssp"/>
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/searchLang"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:hint="@string/search_language"
+        android:textColor="@color/black"
+        android:textColorHint="@color/grey100"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:background="@drawable/less_rounded_bg_grey"
+        android:drawableEnd="@drawable/search_icon" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/langRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_400sdp"/>
+</LinearLayout>

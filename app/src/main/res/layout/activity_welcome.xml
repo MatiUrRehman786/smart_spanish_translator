@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.WelcomeActivity"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/titleTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/spanish_to_english_translator"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textSize="@dimen/_30ssp"
+        android:lineSpacingMultiplier="0.7"
+        android:fontFamily="@font/poppins_extra_bold"
+        android:textColor="@color/app_color"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_60sdp"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/descriptionTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/splash_description"
+        app:layout_constraintTop_toBottomOf="@id/titleTV"
+        android:textSize="@dimen/_12ssp"
+        android:fontFamily="@font/poppins_regular"
+        android:textColor="@color/grey100"
+        android:layout_marginHorizontal="@dimen/_15sdp"/>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="center"
+        app:lottie_rawRes="@raw/splash_animation"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:layout_constraintTop_toBottomOf="@id/descriptionTV"
+        app:layout_constraintBottom_toTopOf="@id/adTV"/>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/loadingAim"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_gravity="center"
+        app:lottie_rawRes="@raw/translate_language"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:layout_constraintTop_toTopOf="@id/lottieView"
+        app:layout_constraintBottom_toBottomOf="@id/lottieView"
+        app:layout_constraintStart_toStartOf="@id/lottieView"
+        app:layout_constraintEnd_toEndOf="@id/lottieView"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/adTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/this_section_may_contain_ads"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:textSize="@dimen/_12ssp"
+        android:lineSpacingMultiplier="0.7"
+        android:fontFamily="@font/poppins_regular"
+        android:textColor="@color/grey100"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/_40sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

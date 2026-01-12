@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <View
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_5sdp"
+        android:backgroundTint="@color/grey100"
+        android:background="@drawable/less_rounded_bg_grey" />
+
+    <TextView
+        android:layout_marginTop="@dimen/_10sdp"
+        android:id="@+id/shareTV"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:text="@string/share_with_friends"
+        android:background="@drawable/rounded_bg_white_grey_stroke"
+        android:textSize="@dimen/_12ssp"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:drawablePadding="@dimen/_10sdp"
+        android:fontFamily="@font/poppins_medium"
+        app:drawableStartCompat="@drawable/share_icon" />
+
+    <TextView
+        android:layout_marginTop="@dimen/_6sdp"
+        android:id="@+id/rateUsTV"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:text="@string/rate_the_app"
+        android:background="@drawable/rounded_bg_white_grey_stroke"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="@color/black"
+        android:gravity="center_vertical"
+        android:drawablePadding="@dimen/_10sdp"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:fontFamily="@font/poppins_medium"
+        app:drawableLeftCompat="@drawable/rate_us_icon" />
+
+    <TextView
+        android:layout_marginTop="@dimen/_6sdp"
+        android:id="@+id/privacyTV"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:text="@string/privacy_policy"
+        android:background="@drawable/rounded_bg_white_grey_stroke"
+        android:textSize="@dimen/_12ssp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:drawablePadding="@dimen/_10sdp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/poppins_medium"
+        app:drawableLeftCompat="@drawable/privacy_icon" />
+
+    <TextView
+        android:layout_marginTop="@dimen/_6sdp"
+        android:id="@+id/exitTV"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:text="@string/exit"
+        android:background="@drawable/rounded_bg_white_grey_stroke"
+        android:textSize="@dimen/_11ssp"
+        android:textColor="@color/red"
+        android:gravity="center_vertical"
+        android:drawablePadding="@dimen/_10sdp"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:fontFamily="@font/poppins_medium"
+        app:drawableLeftCompat="@drawable/exit_icon" />
+
+</LinearLayout>
+

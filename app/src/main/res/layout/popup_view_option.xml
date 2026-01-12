@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/less_rounded_bg_white_alpha"
+    android:padding="@dimen/_15sdp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:id="@+id/faceToFaceLL"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+<!--        <androidx.appcompat.widget.AppCompatImageView-->
+<!--            android:layout_width="@dimen/_13sdp"-->
+<!--            android:layout_height="@dimen/_13sdp"-->
+<!--            app:tint="@color/black"-->
+<!--            android:padding="@dimen/_2sdp"-->
+<!--            android:src="@drawable/check_icon"-->
+<!--            android:visibility="invisible"/>-->
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:src="@drawable/face_to_face_icon" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_regular"
+            android:text="@string/face_to_face"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp" />
+
+    </LinearLayout>
+
+<!--    <View-->
+<!--        android:layout_marginTop="@dimen/_10sdp"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="@dimen/_1sdp"-->
+<!--        android:background="@color/grey50"/>-->
+
+<!--    <LinearLayout-->
+<!--        android:gravity="center"-->
+<!--        android:layout_marginTop="@dimen/_10sdp"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal">-->
+
+<!--        <androidx.appcompat.widget.AppCompatImageView-->
+<!--            android:layout_width="@dimen/_13sdp"-->
+<!--            android:layout_height="@dimen/_13sdp"-->
+<!--            app:tint="@color/black"-->
+<!--            android:padding="@dimen/_2sdp"-->
+<!--            android:src="@drawable/check_icon" />-->
+<!--        <androidx.appcompat.widget.AppCompatImageView-->
+<!--            android:layout_width="@dimen/_15sdp"-->
+<!--            android:layout_height="@dimen/_15sdp"-->
+<!--            app:tint="@color/black"-->
+<!--            android:src="@drawable/side_by_side_icon" />-->
+
+<!--        <androidx.appcompat.widget.AppCompatTextView-->
+<!--            android:layout_marginStart="@dimen/_5sdp"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:fontFamily="@font/poppins_regular"-->
+<!--            android:text="@string/side_by_side"-->
+<!--            android:textColor="@color/black"-->
+<!--            android:textSize="@dimen/_12ssp" />-->
+<!--    </LinearLayout>-->
+
+</LinearLayout>
